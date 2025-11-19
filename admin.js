@@ -1,4 +1,4 @@
-const API_BASE = 'https://script.google.com/a/macros/st.uew.edu.gh/s/AKfycbyDG-gRRwBnjU2JYg4daYOGUGjkF-JrWQpTe1HLoi-4F47jfIJXsL6LvwA0Yr3VMRlN/exec';
+const API_BASE = 'https://script.google.com/macros/s/AKfycbyDG-gRRwBnjU2JYg4daYOGUGjkF-JrWQpTe1HLoi-4F47jfIJXsL6LvwA0Yr3VMRlN/exec';
 
 const loginBtn = document.getElementById('adminLoginBtn');
 const emailInput = document.getElementById('adminEmail');
@@ -91,3 +91,4 @@ document.getElementById('exportCSVBtn').addEventListener('click', async ()=>{
     URL.revokeObjectURL(url);
   } catch(err){ console.error(err); }
 });
+
