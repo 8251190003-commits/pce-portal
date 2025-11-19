@@ -1,0 +1,65 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e3f2fd;
+  margin: 0;
+  padding: 0;
+}
+
+.container {
+  max-width: 800px;
+  margin: 50px auto;
+  background: #ffffff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+.logo {
+  display: block;
+  margin: 0 auto 20px;
+  max-width: 120px;
+}
+
+h2,h3,h4 {
+  text-align: center;
+  color: #0277bd;
+}
+
+.login-box, .actions, .stats, #registrationsList, #addCourseForm {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+input, button {
+  padding: 10px;
+  margin: 5px 0;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  width: 80%;
+}
+
+button {
+  background: #0277bd;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #01579b;
+}
+
+.message {
+  color: red;
+  text-align: center;
+}
+
+.hidden { display: none; }
+
+.registration-row {
+  border-bottom: 1px solid #ccc;
+  width: 90%;
+  padding: 5px 0;
+}

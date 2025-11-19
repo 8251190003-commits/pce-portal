@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCE Admin Portal</title>
+  <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+  <div class="container">
+    <img src="https://pce.edu.gh/newimg/logo.png" alt="PCE Logo" class="logo">
+    <h2>Admin Login</h2>
+    <div class="login-box">
+      <input type="email" id="adminEmail" placeholder="Email">
+      <input type="password" id="adminPassword" placeholder="Password">
+      <button id="adminLoginBtn">Login</button>
+      <p id="loginMsg" class="message"></p>
+    </div>
+
+    <div id="adminDashboard" class="hidden">
+      <h3>Welcome, <span id="adminName"></span></h3>
+      <div class="stats">
+        <p>Total Registered Students: <span id="totalStudents">0</span></p>
+        <p>Total Courses: <span id="totalCourses">0</span></p>
+      </div>
+
+      <div class="actions">
+        <button id="viewRegistrationsBtn">View All Registrations</button>
+        <button id="addCourseBtn">Add Course</button>
+        <button id="exportCSVBtn">Export Registrations CSV</button>
+      </div>
+
+      <div id="registrationsList"></div>
+      <div id="addCourseForm" class="hidden">
+        <h4>Add New Course</h4>
+        <input type="text" id="courseCode" placeholder="Course Code">
+        <input type="text" id="courseTitle" placeholder="Course Title">
+        <input type="text" id="courseLevel" placeholder="Level">
+        <input type="text" id="courseSemester" placeholder="Semester">
+        <input type="text" id="courseProgram" placeholder="Program">
+        <input type="text" id="courseSpecialisation" placeholder="Specialisation">
+        <input type="text" id="courseCredit" placeholder="Credit Hours">
+        <button id="submitCourseBtn">Add Course</button>
+        <p id="courseMsg" class="message"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="admin.js"></script>
+</body>
+</html>

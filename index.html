@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PCE Student Portal</title>
+  <link rel="stylesheet" href="student.css">
+</head>
+<body>
+  <div class="container">
+    <img src="https://pce.edu.gh/newimg/logo.png" alt="PCE Logo" class="logo">
+    <h2>Student Login</h2>
+    <div class="login-box">
+      <input type="text" id="studentIndex" placeholder="Enter Index Number">
+      <button id="studentLoginBtn">Login</button>
+      <p id="loginMsg" class="message"></p>
+    </div>
+
+    <div id="studentDashboard" class="hidden">
+      <h3>Welcome, <span id="studentName"></span></h3>
+      <div class="registration-form">
+        <label>Level</label>
+        <select id="level">
+          <option value="">Select Level</option>
+          <option>Level 100</option>
+          <option>Level 200</option>
+          <option>Level 300</option>
+          <option>Level 400</option>
+        </select>
+
+        <label>Semester</label>
+        <select id="semester">
+          <option value="">Select Semester</option>
+          <option>Semester 1</option>
+          <option>Semester 2</option>
+        </select>
+
+        <label>Program</label>
+        <select id="program">
+          <option value="">Select Program</option>
+          <option>JHS Education</option>
+          <option>Primary Education</option>
+        </select>
+
+        <label>Specialisation</label>
+        <select id="specialisation">
+          <option value="">Select Specialisation</option>
+          <option>Visual Arts</option>
+          <option>Technical Education</option>
+          <option>History & Social Studies</option>
+          <option>Social Studies & History</option>
+          <option>Religious & Moral Education & Social Studies</option>
+          <option>Social Studies & RME</option>
+          <option>Agricultural Science & Home Economics</option>
+          <option>Home Economics & Agric Science</option>
+          <option>ICT & Mathematics</option>
+          <option>Mathematics & ICT</option>
+          <option>Science & Mathematics</option>
+          <option>Mathematics & Science</option>
+          <option>Upper Primary</option>
+        </select>
+
+        <div id="coursesList"></div>
+        <button id="submitRegistrationBtn">Submit Registration</button>
+        <p id="submitMsg" class="message"></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="student.js"></script>
+</body>
+</html>
